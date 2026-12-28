@@ -1,7 +1,7 @@
 import { Children, useState } from 'react'
-// import heroImg from './assets/hero.png'
-// import reactLogo from './assets/react.svg'
-// import viteLogo from './assets/vite.svg'
+import heroImg from './assets/hero.png'
+import reactLogo from './assets/react.svg'
+import viteLogo from './assets/vite.svg'
 import './App.css'
 
 // import StudentCard from './components/StudentCard'
@@ -18,8 +18,15 @@ import './App.css'
 // import InputName from './components/InputName'
 // import Notification from './components/Notification'
 // import LoginStatus from './components/LoginStatus'
-import ShareNameInput from './components/ShareNameInput'
-import DisplayShare from './components/DisplayShare'
+// import ShareNameInput from './components/ShareNameInput'
+// import DisplayShare from './components/DisplayShare'
+import FunctionArray from './components/FunctionArray';
+import ListBottomHandling from './components/ListBottomHandling';
+import DeleteArray from './components/DeleteArray';
+import ObjectState from './components/ObjectState';
+import WithOutDependency from './components/WithOutDependency'
+import EmptyDependency from './components/EmptyDependency'
+import WithDependeny from './components/WithDependeny'
 
 
 
@@ -27,8 +34,8 @@ import DisplayShare from './components/DisplayShare'
 
 function App() {
 
-  const [name,setName] = useState("");
-  const [age,setAge] = useState('');
+  // const [name,setName] = useState("");
+  // const [age,setAge] = useState('');
 
   // function handleClick() {
   //   alert("Shyaam is Smart");
@@ -105,16 +112,25 @@ function App() {
       <ArrayNew
         Movies = {["Spiderman Home Coming", "Spiderman Far From Home", "Spiderman No Way Home", "Spiderman Brand New Day"]}
       /> */}
-      <ShareNameInput
+      {/* <ShareNameInput
       name={name}
       setName={setName}
       age= {age}/>
-      <DisplayShare name={name}/>
+      <DisplayShare name={name}/> */}
    
       {/* <LoginStatus/> */}
       {/* <Notification/> */}
       {/* <Password/>
       <InputName/> */}
-    </>)
+  <FunctionArray/>
+  <ListBottomHandling/>
+  <DeleteArray/>
+  <ObjectState/>
+<WithOutDependency/>
+<EmptyDependency/>
+<WithDependeny/>
+
+</>
+    )
 }
 export default App;
