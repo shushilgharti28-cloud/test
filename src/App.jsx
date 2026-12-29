@@ -27,6 +27,8 @@ import ObjectState from './components/ObjectState';
 import WithOutDependency from './components/WithOutDependency'
 import EmptyDependency from './components/EmptyDependency'
 import WithDependeny from './components/WithDependeny'
+import AssignementDependency from './components/AssignementDependency'
+import Timer from './components/Timer'
 
 
 
@@ -129,6 +131,8 @@ function App() {
 <WithOutDependency/>
 <EmptyDependency/>
 <WithDependeny/>
+<AssignementDependency/>
+<Timer/>
 
 </>
     )
